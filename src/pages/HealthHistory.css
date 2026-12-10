@@ -1,0 +1,531 @@
+
+/* Personal Health History — SakhiCare */
+
+.sh-main {
+  box-sizing: border-box;
+}
+
+/* Welcome banner */
+
+.sh-banner {
+  position: relative;
+  min-height: 205px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 17px;
+  border: 1px solid #f0d8dc;
+  border-radius: 18px;
+  background: linear-gradient(105deg, #f8dfe3, #faeae1 65%, #f0d2d6);
+}
+
+.sh-banner-copy {
+  position: relative;
+  z-index: 2;
+  width: 72%;
+  padding: 26px 30px;
+}
+
+.sh-banner-copy h2 {
+  margin: 0;
+  color: #59253e;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(27px, 3vw, 37px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.sh-banner-copy h2 em {
+  color: #a74868;
+  font-weight: 400;
+}
+
+.sh-banner-copy > p:last-child {
+  max-width: 530px;
+  margin: 12px 0 0;
+  color: #7c606b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.sh-banner-art {
+  position: absolute;
+  inset: 0 0 0 62%;
+  overflow: hidden;
+}
+
+.sh-art-circle {
+  position: absolute;
+  top: 25px;
+  right: 18%;
+  width: 135px;
+  height: 135px;
+  border: 1px solid rgba(157, 73, 102, 0.25);
+  border-radius: 50%;
+  background: rgba(244, 189, 190, 0.55);
+}
+
+.sh-banner-art span:first-of-type {
+  position: absolute;
+  top: 48px;
+  right: 28%;
+  color: #a74868;
+  font-size: 75px;
+}
+
+.sh-banner-art span:last-of-type {
+  position: absolute;
+  right: 7%;
+  bottom: 15px;
+  color: #c17891;
+  font-size: 43px;
+}
+
+/* Overview cards */
+
+.sh-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 17px;
+}
+
+.sh-overview-card {
+  min-width: 0;
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  border: 1px solid #efdfdd;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.sh-overview-pink {
+  background: #fbe8eb;
+}
+
+.sh-overview-peach {
+  background: #fbefe5;
+}
+
+.sh-overview-lilac {
+  background: #f4eaf3;
+}
+
+.sh-overview-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.65);
+  color: #a14364;
+  font-size: 23px;
+}
+
+.sh-overview-card > div {
+  min-width: 0;
+}
+
+.sh-overview-card p {
+  margin: 0 0 6px;
+  color: #7f6c73;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sh-overview-card h3 {
+  margin: 0 0 4px;
+  color: #77314e;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.sh-overview-card > div > span {
+  display: block;
+  color: #927f86;
+  font-size: 9px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.sh-overview-card .sh-visit-value {
+  font-size: 18px;
+}
+
+/* Form panel */
+
+.sh-form-panel,
+.sh-timeline-panel {
+  margin-top: 17px;
+}
+
+.sh-form-panel .sc-panel-heading,
+.sh-timeline-panel .sc-panel-heading {
+  padding-bottom: 16px;
+}
+
+.sh-panel-mark {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f8e7ea;
+  color: #a44967;
+  font-size: 24px;
+}
+
+.sh-form-intro {
+  margin: 15px 0 20px;
+  color: #89767d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.sh-form {
+  display: grid;
+  gap: 0;
+}
+
+.sh-form-section {
+  padding: 22px 0;
+  border-top: 1px solid #f1e6e3;
+}
+
+.sh-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sh-section-title > span {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #f8e7ea;
+  color: #a14364;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sh-section-title h3 {
+  margin: 0;
+  color: #5d3348;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.sh-section-title p {
+  margin: 5px 0 0;
+  color: #99858d;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.sh-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.sh-form label {
+  min-width: 0;
+  display: grid;
+  gap: 9px;
+  color: #705d65;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sh-form-section > label {
+  margin-top: 2px;
+}
+
+.sh-form input,
+.sh-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 12px 13px;
+  border: 1px solid #eadbdc;
+  border-radius: 9px;
+  box-sizing: border-box;
+  outline: none;
+  background: #fffaf7;
+  color: #50333f;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.sh-form input[type='date'] {
+  color-scheme: light;
+  cursor: pointer;
+}
+
+.sh-form input[type='date']::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+.sh-form textarea {
+  min-height: 90px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.sh-form input::placeholder,
+.sh-form textarea::placeholder {
+  color: #b29da5;
+}
+
+.sh-form input:focus,
+.sh-form textarea:focus {
+  border-color: #c47b9b;
+  box-shadow: 0 0 0 3px rgba(196, 123, 155, 0.12);
+}
+
+.sh-field-hint {
+  margin: 9px 0 0;
+  color: #9b878e;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.sh-form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  padding-top: 19px;
+  border-top: 1px solid #f1e6e3;
+}
+
+.sh-form-footer p {
+  flex: 1;
+  min-width: 150px;
+  margin: 0;
+  color: #8d3958;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sh-form-footer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #87304f;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sh-form-footer button:hover {
+  background: #69243e;
+}
+
+/* Health history timeline */
+
+.sh-entry-count {
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #f8e7ea;
+  color: #84334f;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.sh-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 16px 23px;
+  border: 1px dashed #e8cbd4;
+  border-radius: 12px;
+  background: #fff9f6;
+  text-align: center;
+}
+
+.sh-empty > span {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f8e7ea;
+  color: #a44967;
+  font-size: 25px;
+}
+
+.sh-empty h3 {
+  margin: 12px 0 7px;
+  color: #61364b;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.sh-empty p {
+  max-width: 420px;
+  margin: 0;
+  color: #8b7880;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.sh-timeline {
+  display: grid;
+  gap: 17px;
+  padding-top: 5px;
+}
+
+.sh-timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 13px minmax(0, 1fr);
+  gap: 14px;
+}
+
+.sh-timeline-item:not(:last-child)::before {
+  position: absolute;
+  top: 14px;
+  bottom: -22px;
+  left: 5px;
+  width: 1px;
+  background: #e9cbd5;
+  content: '';
+}
+
+.sh-timeline-marker {
+  position: relative;
+  z-index: 1;
+  width: 11px;
+  height: 11px;
+  margin-top: 19px;
+  border: 2px solid #fffdfb;
+  border-radius: 50%;
+  background: #b9778b;
+  box-shadow: 0 0 0 2px #e9cbd5;
+}
+
+.sh-timeline-card {
+  min-width: 0;
+  padding: 17px 19px;
+  border: 1px solid #efe1de;
+  border-radius: 12px;
+  background: #fffaf7;
+  overflow-wrap: anywhere;
+}
+
+.sh-record-date {
+  margin: 0 0 13px;
+  color: #a04e69;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.sh-record-field {
+  margin-top: 12px;
+}
+
+.sh-record-field strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #704258;
+  font-size: 11px;
+}
+
+.sh-record-field p {
+  margin: 0;
+  color: #89767d;
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.sh-footer {
+  padding-bottom: 5px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .sh-overview {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .sh-overview-card {
+    min-height: 83px;
+    padding: 13px;
+  }
+
+  .sh-overview-card h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sh-banner {
+    min-height: 220px;
+  }
+
+  .sh-banner-copy {
+    width: 88%;
+    padding: 22px 17px;
+  }
+
+  .sh-banner-copy h2 {
+    font-size: 29px;
+  }
+
+  .sh-banner-art {
+    left: 48%;
+    opacity: 0.45;
+  }
+
+  .sh-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .sh-form-section {
+    padding: 19px 0;
+  }
+
+  .sh-section-title h3 {
+    font-size: 17px;
+  }
+
+  .sh-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .sh-form-footer button {
+    width: 100%;
+    min-height: 43px;
+  }
+
+  .sh-timeline-card {
+    padding: 15px;
+  }
+}

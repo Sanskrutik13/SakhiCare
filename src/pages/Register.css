@@ -1,0 +1,47 @@
+
+@import './Login.css';
+
+.register-form {
+  max-width: 460px;
+}
+
+.register-form .form-description {
+  margin-bottom: 20px;
+}
+
+.register-personal-row {
+  display: grid;
+  grid-template-columns: 1.5fr .7fr;
+  gap: 14px;
+}
+
+.register-field {
+  min-width: 0;
+}
+
+.register-field label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #514148;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.register-field input {
+  width: 100%;
+}
+
+.register-form > label {
+  margin-top: 17px;
+}
+
+.register-form .auth-submit {
+  margin-top: 25px;
+}
+
+@media (max-width: 420px) {
+  .register-personal-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

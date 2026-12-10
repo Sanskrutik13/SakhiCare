@@ -1,0 +1,909 @@
+
+.sc-dashboard {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  background: #fff9f5;
+  color: #50333f;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Sidebar */
+
+.sc-sidebar {
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 15px 18px;
+  border-right: 1px solid #f0e0dd;
+  background: #fffaf7;
+}
+
+.sc-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 7px 26px;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #602941;
+}
+
+.sc-brand img {
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sc-brand > span > span {
+  color: #a64d6a;
+}
+
+.sc-menu-label {
+  margin: 8px 12px 13px;
+  color: #a18a91;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.sc-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sc-nav-link {
+  min-height: 47px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #705d65;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+
+.sc-nav-link:hover,
+.sc-nav-active {
+  background: #f7e1e5;
+  color: #84334f;
+}
+
+.sc-nav-icon {
+  width: 24px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 21px;
+}
+
+.sc-sidebar-bottom {
+  margin-top: auto;
+}
+
+.sc-sidebar-note {
+  padding: 15px 12px;
+  border-radius: 12px;
+  background: #f9eeeb;
+}
+
+.sc-sidebar-note span {
+  color: #a64d6a;
+  font-size: 22px;
+}
+
+.sc-sidebar-note p {
+  margin: 6px 0 0;
+  color: #775b66;
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+}
+
+.sc-logout {
+  display: block;
+  padding: 18px 12px 0;
+  color: #826c74;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* Main content */
+
+.sc-main {
+  width: 100%;
+  max-width: 1500px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 28px clamp(20px, 3.5vw, 48px);
+}
+
+.sc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.sc-date-label,
+.sc-eyebrow {
+  margin: 0 0 9px;
+  color: #a04e69;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.sc-header h1 {
+  margin: 0;
+  color: #583047;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.sc-header h1 em {
+  color: #a44d69;
+  font-weight: 400;
+}
+
+.sc-header h1 > span {
+  color: #b9778b;
+  font-size: 24px;
+}
+
+.sc-subtitle {
+  margin: 7px 0 0;
+  color: #89767d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.sc-profile-mark {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #efd7dd;
+  border-radius: 50%;
+  background: #f8e4e7;
+  color: #8b3856;
+  font-size: 26px;
+}
+
+/* Wellness banner */
+
+.sc-wellness-banner {
+  position: relative;
+  min-height: 225px;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid #f0d8dc;
+  border-radius: 18px;
+  background: linear-gradient(105deg, #f8dfe3, #faeae1 65%, #f0d2d6);
+}
+
+.sc-banner-copy {
+  position: relative;
+  z-index: 2;
+  width: 66%;
+  padding: 29px 30px;
+}
+
+.sc-banner-copy h2 {
+  margin: 0;
+  color: #59253e;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(29px, 3vw, 41px);
+  font-weight: 400;
+  line-height: 1.16;
+}
+
+.sc-banner-copy h2 em {
+  color: #a74868;
+  font-weight: 400;
+}
+
+.sc-banner-copy > p:not(.sc-eyebrow) {
+  max-width: 400px;
+  margin: 12px 0 17px;
+  color: #7c606b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.sc-banner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 11px 16px;
+  border-radius: 7px;
+  background: #87304f;
+  color: white;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.sc-banner-button:hover {
+  background: #69243e;
+}
+
+.sc-banner-button span {
+  font-size: 18px;
+}
+
+.sc-banner-art {
+  position: absolute;
+  inset: 0 0 0 55%;
+  overflow: hidden;
+}
+
+.sc-banner-sun {
+  position: absolute;
+  top: 18px;
+  right: 25%;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: #f4bdbe;
+}
+
+.sc-banner-orbit {
+  position: absolute;
+  right: 3%;
+  bottom: -95px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(157, 73, 102, .25);
+  border-radius: 50%;
+}
+
+.sc-banner-art img {
+  position: absolute;
+  right: 14%;
+  bottom: 8px;
+  width: clamp(100px, 14vw, 170px);
+  height: clamp(100px, 14vw, 170px);
+  border-radius: 50%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.sc-banner-flower {
+  position: absolute;
+  right: 5%;
+  top: 24px;
+  color: #c17891;
+  font-size: 39px;
+}
+
+.sc-banner-leaf {
+  position: absolute;
+  left: 7%;
+  bottom: 8px;
+  color: #c08091;
+  font-size: 76px;
+  transform: rotate(-30deg);
+}
+
+/* Summary cards */
+
+.sc-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 17px;
+}
+
+.sc-stat-card {
+  min-width: 0;
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid #efdfdd;
+  border-radius: 14px;
+}
+
+.sc-stat-pink { background: #fbe8eb; }
+.sc-stat-peach { background: #fbefe5; }
+.sc-stat-lilac { background: #f4eaf3; }
+
+.sc-stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,.65);
+  color: #a14364;
+  font-size: 23px;
+}
+
+.sc-stat-card > div { min-width: 0; }
+
+.sc-stat-card p {
+  margin: 0 0 6px;
+  color: #7f6c73;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sc-stat-card h3 {
+  margin: 0 0 4px;
+  color: #77314e;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.sc-stat-card > div > span {
+  display: block;
+  color: #927f86;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+/* Panels */
+
+.sc-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 15px;
+  margin-top: 17px;
+}
+
+.sc-panel {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #efe1de;
+  border-radius: 15px;
+  background: #fffdfb;
+}
+
+.sc-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1e6e3;
+}
+
+.sc-panel-heading .sc-eyebrow {
+  margin-bottom: 6px;
+}
+
+.sc-panel-heading h2 {
+  margin: 0;
+  color: #5d3348;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.sc-panel-heading > a {
+  color: #923d5b;
+  font-size: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sc-panel-heading > a:hover,
+.sc-text-link:hover {
+  text-decoration: underline;
+}
+
+/* Real current-month calendar */
+
+.sc-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  padding-top: 15px;
+}
+
+.sc-weekday {
+  padding: 5px 0;
+  color: #9b858e;
+  font-size: 10px;
+  text-align: center;
+}
+
+.sc-calendar-day {
+  min-height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #65515a;
+  font-size: 11px;
+}
+
+.sc-empty-day {
+  pointer-events: none;
+}
+
+.sc-calendar-day.sc-today {
+  background: #87304f;
+  color: #fff;
+  font-weight: 700;
+}
+
+.sc-calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 17px;
+  padding-top: 12px;
+  border-top: 1px solid #f3e8e5;
+}
+
+.sc-calendar-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #87737b;
+  font-size: 10px;
+}
+
+.sc-calendar-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.sc-legend-period { background: #e99aac; }
+.sc-legend-symptom { background: #b8a5d4; }
+
+.sc-empty-note {
+  margin: 12px 0 0;
+  color: #99868d;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Mood section */
+
+.sc-heart-mark {
+  color: #b65a78;
+  font-size: 27px;
+}
+
+.sc-mood-description {
+  margin: 15px 0;
+  color: #89757d;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.sc-mood-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sc-mood-option {
+  min-width: 0;
+  min-height: 69px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #f0e2e2;
+  border-radius: 11px;
+  background: #fff8f5;
+  color: #765d68;
+  font-size: 10px;
+  transition: border-color .2s, background .2s;
+}
+
+.sc-mood-option:hover {
+  border-color: #d6a0b2;
+  background: #fae9ed;
+}
+
+.sc-mood-option > span {
+  color: #a64b6b;
+  font-size: 23px;
+}
+
+.sc-text-link {
+  display: inline-block;
+  margin-top: 17px;
+  color: #8d3958;
+  font-size: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Recent activity empty state */
+
+.sc-activity-panel {
+  margin-top: 17px;
+}
+
+.sc-activity-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 23px 15px 16px;
+  text-align: center;
+}
+
+.sc-activity-empty > span {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f8e7ea;
+  color: #a44967;
+  font-size: 25px;
+}
+
+.sc-activity-empty h3 {
+  margin: 12px 0 6px;
+  color: #61364b;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.sc-activity-empty p {
+  max-width: 440px;
+  margin: 0;
+  color: #8b7880;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.sc-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+  color: #9b878e;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .sc-dashboard {
+    grid-template-columns: 215px minmax(0, 1fr);
+  }
+
+  .sc-sidebar { padding-right: 10px; padding-left: 10px; }
+  .sc-brand { font-size: 23px; }
+  .sc-main { padding: 22px 20px; }
+  .sc-stat-card { padding: 12px; gap: 9px; }
+  .sc-stat-icon { width: 35px; height: 35px; }
+  .sc-content-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 700px) {
+  .sc-dashboard { display: block; }
+
+  .sc-sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 10px 12px;
+    border-right: 0;
+    border-bottom: 1px solid #f0e0dd;
+  }
+
+  .sc-brand {
+    padding: 0 5px 12px;
+    font-size: 22px;
+  }
+
+  .sc-brand img { width: 42px; height: 42px; }
+
+  .sc-menu-label,
+  .sc-sidebar-bottom { display: none; }
+
+  .sc-nav {
+    flex-direction: row;
+    gap: 7px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .sc-nav-link {
+    min-height: 39px;
+    flex-shrink: 0;
+    gap: 7px;
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .sc-nav-icon { font-size: 17px; }
+
+  .sc-main { padding: 20px 13px; }
+  .sc-header { margin-bottom: 18px; }
+  .sc-header h1 { font-size: 28px; }
+  .sc-subtitle { max-width: 280px; }
+
+  .sc-wellness-banner { min-height: 230px; }
+  .sc-banner-copy { width: 78%; padding: 22px 17px; }
+  .sc-banner-copy h2 { font-size: 30px; }
+  .sc-banner-copy > p:not(.sc-eyebrow) { max-width: 260px; }
+  .sc-banner-art { left: 45%; opacity: .45; }
+
+  .sc-stats { grid-template-columns: 1fr; gap: 9px; }
+  .sc-stat-card { min-height: 82px; padding: 13px; }
+  .sc-stat-card h3 { font-size: 20px; }
+
+  .sc-panel { padding: 15px 12px; }
+  .sc-panel-heading h2 { font-size: 19px; }
+  .sc-panel-heading > a { white-space: normal; text-align: right; }
+
+  .sc-calendar-grid { gap: 3px; }
+  .sc-calendar-day { min-height: 31px; }
+  .sc-mood-grid { gap: 6px; }
+
+  .sc-footer { flex-direction: column; }
+}
+
+/* ===== SakhiCare calendar improvements ===== */
+
+.sc-calendar-panel {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sc-calendar-panel .sc-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.sc-calendar-panel .sc-panel-heading > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sc-calendar-panel .sc-panel-heading button {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #efd9df;
+  border-radius: 10px;
+  background: #fff7f7;
+  color: #8c3154;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sc-calendar-panel .sc-panel-heading button:hover {
+  background: #8c3154;
+  color: white;
+}
+
+.sc-calendar-panel .sc-panel-heading a {
+  color: #8c3154;
+  white-space: nowrap;
+}
+
+.sc-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px 4px;
+  width: 100%;
+  text-align: center;
+}
+
+.sc-calendar-grid .sc-weekday {
+  padding: 8px 0;
+  color: #987b88;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sc-calendar-grid .sc-calendar-day {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  max-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  border-radius: 12px;
+  color: #644b58;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sc-calendar-grid .sc-empty-day {
+  visibility: hidden;
+}
+
+.sc-calendar-grid .sc-calendar-day:not(.sc-empty-day):not(.sc-today):hover {
+  background: #fff0f3;
+}
+
+.sc-calendar-grid .sc-calendar-day.sc-today {
+  background: #8c3154;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+.sc-calendar-grid .sc-calendar-day.sc-legend-period-day {
+  background: #f8dce5;
+  color: #8c3154;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.sc-calendar-grid .sc-calendar-day.sc-today.sc-legend-period-day {
+  background: #8c3154;
+  color: #ffffff;
+  outline: 2px solid #e9b9ca;
+  outline-offset: 2px;
+}
+
+.sc-calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 18px;
+  padding-top: 16px;
+}
+
+.sc-calendar-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #927786;
+  font-size: 13px;
+}
+
+.sc-calendar-legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+}
+
+.sc-calendar-legend .sc-legend-period {
+  background: #e995b0;
+}
+
+.sc-calendar-legend .sc-legend-symptom {
+  background: #b9a1d8;
+}
+
+@media (max-width: 600px) {
+  .sc-calendar-panel {
+    padding: 18px;
+  }
+
+  .sc-calendar-panel .sc-panel-heading {
+    align-items: flex-start;
+  }
+
+  .sc-calendar-panel .sc-panel-heading > div:last-child {
+    width: 100%;
+  }
+
+  .sc-calendar-grid {
+    gap: 6px 2px;
+  }
+
+  .sc-calendar-grid .sc-weekday {
+    font-size: 11px;
+  }
+
+  .sc-calendar-grid .sc-calendar-day {
+    font-size: 12px;
+    border-radius: 9px;
+  }
+}
+
+/* Calendar month navigation and Cycle history */
+
+.sc-calendar-panel .sc-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sc-calendar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sc-month-arrows {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sc-month-arrows button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #efd5de;
+  border-radius: 50%;
+  background: #fff7f8;
+  color: #8c3154;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sc-month-arrows button:hover {
+  background: #8c3154;
+  color: #ffffff;
+}
+
+.sc-cycle-history-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #8c3154;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sc-cycle-history-link:hover {
+  text-decoration: underline;
+}
+
+.sc-cycle-history-link span {
+  transition: transform 0.2s ease;
+}
+
+.sc-cycle-history-link:hover span {
+  transform: translateX(3px);
+}
+
+@media (max-width: 600px) {
+  .sc-calendar-actions {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
